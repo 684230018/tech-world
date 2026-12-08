@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECH WORLD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TECH WORLD</h1>
+    <p>โลกแห่งเทคโนโลยีและนวัตกรรม</p>
+</header>
+
+<nav>
+    <a href="#home">หน้าหลัก</a>
+    <a href="#html">HTML5</a>
+    <a href="#network">Network</a>
+    <a href="#ai">AI</a>
+</nav>
+
+<section id="home">
+    <h2>ยินดีต้อนรับสู่ TECH WORLD</h2>
+    <p>เว็บไซต์แบ่งปันความรู้เกี่ยวกับเทคโนโลยี
+    อินเทอร์เน็ต และนวัตกรรมสมัยใหม่</p>
+</section>
+
+<section id="html">
+    <h2>HTML5 และ CSS3</h2>
+    <p>HTML5 ใช้สร้างโครงสร้างเว็บไซต์
+    ส่วน CSS3 ใช้ตกแต่งเว็บไซต์ให้สวยงาม</p>
+</section>
+
+<section id="network">
+    <h2>Internet & Network</h2>
+    <p>เรียนรู้เกี่ยวกับ IP Address, IPv4,
+    IPv6 และ DNS</p>
+</section>
+
+<section id="ai">
+    <h2>Artificial Intelligence</h2>
+    <p>AI คือเทคโนโลยีที่ช่วยให้คอมพิวเตอร์
+    สามารถทำงานที่ต้องใช้ความฉลาดได้</p>
+</section>
+
+<footer>
+    <p>© 2026 TECH WORLD</p>
+</footer>
+
+</body>
+</html>
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #edf4ff;
+    color: #222;
+}
+
+header {
+    background: #102b50;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+nav {
+    background: #1769aa;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+section {
+    background: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+h2 {
+    color: #1769aa;
+}
+
+footer {
+    background: #102b50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
